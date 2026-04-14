@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frozen World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO -->
+<div id="intro">
+    <div class="intro-content">
+        <h1 class="logo">Frozen World</h1>
+        <p class="tagline">A Disney Experience</p>
+    </div>
+</div>
+
+<!-- BACKGROUND -->
+<div class="aurora"></div>
+<div class="snow-back"></div>
+<div class="snow-front"></div>
+
+<header>
+    <h1>Do You Want To Be The Next Frozen?</h1>
+    <p>This page is for you</p>
+
+    <!-- MAGIC BUTTON -->
+    <div class="magic-btn-container">
+        <button id="magicBtn">Open Magic</button>
+    </div>
+</header>
+
+<main>
+
+    <!-- FOTO -->
+    <section class="reveal">
+        <h2>Frozen</h2>
+        <div class="foto">
+            <img src="Froz1.jpg">
+            <img src="Froz2.jpg">
+        </div>
+    </section>
+
+    <!-- AUDIO -->
+    <section class="reveal">
+        <h2>ost song</h2>
+
+        <audio id="audio">
+            <source src="audio.mp3">
+        </audio>
+
+        <div class="player">
+            <button id="playBtn">▶</button>
+            <button id="pauseBtn">⏸</button>
+
+            <div class="progress-container">
+                <div id="progress"></div>
+            </div>
+
+            <div class="time">
+                <span id="current">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="audio-visual">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="reveal">
+        <h2>Trailer video</h2>
+        <video controls>
+            <source src="video.mp4">
+        </video>
+    </section>
+
+</main>
+
+<!-- POPUP MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal">&times;</span>
+        <h2>Frozen Magic</h2>
+        <p id="modalText">Welcome...</p>
+        <button id="closeBtn">Close</button>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
